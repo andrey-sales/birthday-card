@@ -6,22 +6,20 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
-import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.unit.sp
+import androidx.compose.ui.unit.em
+import com.andreysales.happybirthday.R
 
 private val BirthdayColors = lightColorScheme(
-    primary = Color(0xFF6200EE),
-    secondary = Color(0xFF03DAC5),
-    onBackground = Color.Black,
+    primary = Color(0xFFD81B70),
+    secondary = Color(0xFF5B1FBF),
 )
 
 private val BirthdayTypography = Typography(
-    displaySmall = TextStyle(
-        fontFamily = FontFamily.SansSerif,
-        fontWeight = FontWeight.Light,
-        fontSize = 36.sp,
-        lineHeight = 44.sp,
+    displayLarge = TextStyle(
+        fontFamily = FontFamily(Font(R.font.chewy)),
+        lineHeight = 1.05.em,
     ),
 )
 
