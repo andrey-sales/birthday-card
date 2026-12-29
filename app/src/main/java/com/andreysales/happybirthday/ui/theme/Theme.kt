@@ -1,15 +1,14 @@
 package com.andreysales.happybirthday.ui.theme
 
+import android.graphics.Typeface
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
-import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.em
-import com.andreysales.happybirthday.R
 
 private val BirthdayColors = lightColorScheme(
     primary = Color(0xFFD81B70),
@@ -18,8 +17,9 @@ private val BirthdayColors = lightColorScheme(
 
 private val BirthdayTypography = Typography(
     displayLarge = TextStyle(
-        fontFamily = FontFamily(Font(R.font.chewy)),
-        lineHeight = 1.05.em,
+        fontFamily = FontFamily(Typeface.create("casual", Typeface.BOLD)),
+        lineHeight = 1.2.em,
+        letterSpacing = 0.02.em,
     ),
 )
 

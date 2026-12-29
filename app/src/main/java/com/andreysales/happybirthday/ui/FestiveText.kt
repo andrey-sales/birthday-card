@@ -7,6 +7,7 @@ import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalDensity
@@ -16,6 +17,10 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+
+private val OutlineWidth = 9.dp
+
+private fun roundStroke(width: Float) = Stroke(width = width, cap = StrokeCap.Round, join = StrokeJoin.Round)
 
 @Composable
 fun FestiveText(
@@ -27,7 +32,7 @@ fun FestiveText(
     maxLines: Int,
     modifier: Modifier = Modifier,
 ) {
-    val outline = with(LocalDensity.current) { Stroke(width = 8.dp.toPx(), join = StrokeJoin.Round) }
+    val outline = with(LocalDensity.current) { roundStroke(OutlineWidth.toPx()) }
     val autoSize = TextAutoSize.StepBased(minFontSize = 18.sp, maxFontSize = maxFontSize, stepSize = 1.sp)
     val aligned = style.copy(textAlign = textAlign)
 
